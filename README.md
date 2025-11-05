@@ -1,6 +1,10 @@
-## Hi there 👋
+## Hello there, and welcome in 👋
+If you're here, you likely saw one of my videos or posts highlighting a script or tool that you could use.
 
+I appreciate any feedback, issue reports, and of course if you would like to contribute, please feel free to create a pull request and make changes.
+Requests for additions to scripts can be made, but I review them in my spare time, so please be patient.
 <!--
+
 **TheBeardofKnowledge/TheBeardofKnowledge** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
